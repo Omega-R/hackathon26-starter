@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "clinic-assistant-1"
+version = "0.1.0"
+description = "AI Clinic Assistant 1"
+authors = ["Hacker <hacker@omega-r.com>"]
+readme = "README.md"
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+chainlit = "^2.10.0"
+langgraph = "^0.2.62"
+langchain-openai = "0.3.3"
+langchain-core = "^0.3.33"
+python-dotenv = "^1.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+start-app = "app.main:main"
